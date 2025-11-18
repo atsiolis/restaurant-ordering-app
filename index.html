@@ -1,0 +1,62 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Smythe&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <header>
+            <h1>Jimmy's Diner</h1>
+            <h2>The best burgers and pizzas in town.</h2>
+        </header>
+
+        <main>
+            <div class="menu-container" id="menu-container"></div>
+
+            <section
+                class="checkout-container"
+                id="checkout-container"
+            ></section>
+        </main>
+
+        <section class="modal hidden" id="modal">
+            <div class="modal-close-button" id="close-modal">X</div>
+            <h3 class="modal-header">Enter card details</h3>
+
+            <div class="modal-body">
+                <div class="modal-input">
+                    <input
+                        type="text"
+                        id="card-name"
+                        placeholder="Cardholder name"
+                        required
+                    />
+                </div>
+                <div class="modal-input">
+                    <input
+                        type="text"
+                        id="card-number"
+                        placeholder="Card number"
+                        required
+                    />
+                </div>
+                <div class="modal-input">
+                    <input
+                        type="text"
+                        id="card-cvv"
+                        placeholder="CVV"
+                        required
+                    />
+                </div>
+            </div>
+            <button class="modal-button" id="pay-btn">Pay</button>
+        </section>
+
+        <section class="order-complete hidden" id="complete"></section>
+        <script src="index.js" type="module"></script>
+    </body>
+</html>
